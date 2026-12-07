@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" fill="none">
+  <defs>
+    <linearGradient id="paper" x1="35" y1="8" x2="566" y2="353" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FCE9E8"/>
+      <stop offset="1" stop-color="#F8C7CF"/>
+    </linearGradient>
+    <linearGradient id="card" x1="198" y1="55" x2="396" y2="315" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDF8"/>
+      <stop offset="1" stop-color="#FFF5ED"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" rx="28" fill="url(#paper)"/>
+  <circle cx="68" cy="282" r="90" fill="#F5AFAF" fill-opacity=".35"/>
+  <circle cx="531" cy="51" r="91" fill="#fff" fill-opacity=".3"/>
+  <path d="M130 360c33-87 53-154 54-210" stroke="#648A70" stroke-width="7" stroke-linecap="round"/>
+  <path d="M168 194c-46-17-55-45-39-55 20-12 42 13 39 55ZM176 157c-5-45 19-64 33-49 14 16-5 41-33 49ZM137 258c-38-11-46-36-30-46 17-10 35 12 30 46Z" fill="#7DA583"/>
+  <path d="M447 357c-15-81-12-143 12-204" stroke="#648A70" stroke-width="7" stroke-linecap="round"/>
+  <path d="M454 212c40-24 42-51 24-57-21-7-36 21-24 57ZM454 171c-1-42-25-57-37-41-12 17 10 37 37 41Z" fill="#87A88B"/>
+  <rect x="204" y="48" width="192" height="260" rx="18" fill="url(#card)" stroke="#fff" stroke-width="3"/>
+  <path d="M247 108c0-15 12-27 27-27 10 0 18 5 25 15 7-10 15-15 26-15 14 0 26 12 26 27 0 32-52 62-52 62s-52-30-52-62Z" fill="#E8A6A6"/>
+  <path d="M249 195h101" stroke="#D3A98F" stroke-width="2" stroke-linecap="round"/>
+  <path d="M264 215h71M277 232h45" stroke="#C1A693" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="269" cy="282" r="28" stroke="#D9A54F" stroke-width="7"/>
+  <circle cx="311" cy="282" r="28" stroke="#D9A54F" stroke-width="7"/>
+  <path d="m462 94 4 11 11 4-11 4-4 11-4-11-11-4 11-4 4-11Z" fill="#fff"/>
+  <circle cx="126" cy="91" r="5" fill="#fff"/>
+</svg>

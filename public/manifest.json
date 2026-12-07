@@ -1,0 +1,17 @@
+{
+  "name": "EventForge Check-in",
+  "short_name": "Check-in",
+  "description": "EventForge attendee check-in",
+  "start_url": "/check-in",
+  "display": "standalone",
+  "background_color": "#f7f8fa",
+  "theme_color": "#6d4aff",
+  "icons": [
+    {
+      "src": "/eventforge-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
