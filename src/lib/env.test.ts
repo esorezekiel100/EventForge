@@ -44,7 +44,7 @@ describe("environment configuration", () => {
     expect(result.success).toBe(false);
   });
 
-  it("requires non-local production endpoints and a strong auth secret", () => {
+  it("requires a production database, public URL, and strong auth secret", () => {
     const missingProductionValues = envSchema.safeParse({
       NODE_ENV: "production",
       AUTH_SECRET: "short",
@@ -56,7 +56,6 @@ describe("environment configuration", () => {
       NODE_ENV: "production",
       AUTH_SECRET: "a-secure-production-secret-with-more-than-32-characters",
       DATABASE_URL: "postgresql://app:secret@db.example.com:5432/eventforge",
-      REDIS_URL: "redis://cache.example.com:6379",
       AUTH_URL: "https://events.example.com",
     });
 
@@ -66,7 +65,6 @@ describe("environment configuration", () => {
       NODE_ENV: "production",
       AUTH_SECRET: "a-secure-production-secret-with-more-than-32-characters",
       DATABASE_URL: "postgresql://app:secret@db.example.com:5432/eventforge",
-      REDIS_URL: "http://cache.example.com",
       AUTH_URL: "http://events.example.com",
     });
 

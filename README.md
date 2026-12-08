@@ -6,7 +6,7 @@ TypeScript, PostgreSQL, Prisma, and Auth.js.
 ## Requirements
 
 - Node.js 22.12 or newer
-- Docker Desktop (or local PostgreSQL 16 and Redis 7)
+- Docker Desktop (or local PostgreSQL 16)
 
 ## Local setup
 

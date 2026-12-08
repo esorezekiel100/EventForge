@@ -23,15 +23,6 @@ export const envSchema = z
       .default(
         "postgresql://eventforge:eventforge@localhost:5432/eventforge?schema=public",
       ),
-    REDIS_URL: z
-      .string()
-      .url()
-      .refine(
-        (value) =>
-          value.startsWith("redis://") || value.startsWith("rediss://"),
-        "REDIS_URL must use Redis.",
-      )
-      .default("redis://localhost:6379"),
     AUTH_SECRET: optionalNonEmpty,
     AUTH_URL: z.string().url().default("http://localhost:3000"),
     AUTH_GOOGLE_ID: optionalNonEmpty,
@@ -79,13 +70,6 @@ export const envSchema = z
           path: ["DATABASE_URL"],
           message:
             "Set DATABASE_URL to the production database connection string.",
-        });
-      }
-      if (env.REDIS_URL === "redis://localhost:6379") {
-        context.addIssue({
-          code: z.ZodIssueCode.custom,
-          path: ["REDIS_URL"],
-          message: "Set REDIS_URL to the production Redis connection string.",
         });
       }
       if (env.AUTH_URL === "http://localhost:3000") {
